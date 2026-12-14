@@ -76,7 +76,7 @@ Python, pandas, NumPy, SciPy, statsmodels, Seaborn, Matplotlib, Jupyter-style ce
 
 ## Author
 
-Camilo andres delagdo — data analyst in career transition.
+Camilo andres delagdo — Data Analyst / Quality Analyst
 
 ## License and Dataset Attribution
 
